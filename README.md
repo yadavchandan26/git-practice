@@ -1,2 +1,2 @@
-print("welcoming myself after 1 month of break")print("age:19")
-..
+age=18
+print('adult') if age>18 else print("no adult")
