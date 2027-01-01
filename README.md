@@ -1,3 +1,1 @@
-sparkle
-  
-sparkle 2x
+welcoming 2027
